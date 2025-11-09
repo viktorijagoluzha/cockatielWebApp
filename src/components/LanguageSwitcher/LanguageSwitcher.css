@@ -1,0 +1,12 @@
+.language-dropdown {
+  min-width: 150px;
+}
+
+.dropdown-item.active {
+  background-color: #ffc107;
+  color: #000;
+}
+
+.dropdown-item:hover {
+  background-color: #f8f9fa;
+}

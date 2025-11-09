@@ -1,0 +1,84 @@
+.cocktail-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.cocktail-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2) !important;
+}
+
+.cocktail-image {
+  height: 250px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.cocktail-card:hover .cocktail-image {
+  transform: scale(1.1);
+}
+
+.search-input {
+  border-radius: 25px 0 0 25px;
+  border: 2px solid #ffc107;
+  padding: 12px 20px;
+}
+
+.search-input:focus {
+  border-color: #ffc107;
+  box-shadow: 0 0 0 0.2rem rgba(255, 193, 7, 0.25);
+}
+
+.btn-warning {
+  border-radius: 0 25px 25px 0;
+  padding: 12px 30px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-warning:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(255, 193, 7, 0.3);
+}
+
+.card-title {
+  color: #212529;
+  font-size: 1.25rem;
+}
+
+.card-text {
+  font-size: 0.9rem;
+}
+
+.card-text strong {
+  color: #495057;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .cocktail-image {
+    height: 200px;
+  }
+  
+  .search-input {
+    border-radius: 25px 25px 0 0;
+  }
+  
+  .btn-warning {
+    border-radius: 0 0 25px 25px;
+    width: 100%;
+  }
+}
+
+/* Loading and error states */
+.spinner-border {
+  width: 3rem;
+  height: 3rem;
+}
+
+.alert {
+  border-radius: 15px;
+  padding: 2rem;
+}

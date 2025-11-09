@@ -1,0 +1,11 @@
+footer {
+  margin-top: auto;
+}
+
+.hover-link {
+  transition: color 0.3s ease;
+}
+
+.hover-link:hover {
+  color: #ffc107 !important;
+}

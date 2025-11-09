@@ -1,23 +1,31 @@
-import 'bootstrap/dist/css/bootstrap.min.css'
-import { useAuth0 } from '@auth0/auth0-react'
+import React from 'react'
 import { BrowserRouter as Router } from 'react-router-dom'
-import UpperNav from './Components/UI/UpperNav'
-import HomePage from './Components/Views/HomePage'
-import Footer from './Components/UI/Footer'
-import PageRouter from './Components/Views/PageRouter'
+import { Auth0Provider } from '@auth0/auth0-react'
+import Layout from './components/layout/Layout'
+import AppRoutes from './routes/AppRoutes'
+import { CartProvider } from './context/CartContext'
+import './i18n'
+import './App.css'
+import 'bootstrap/dist/css/bootstrap.min.css'
 
-const App = () => {
-  const { isAuthenticated } = useAuth0()
+function App() {
+  const domain = process.env.REACT_APP_AUTH0_DOMAIN
+  const clientId = process.env.REACT_APP_AUTH0_CLIENT_ID
 
   return (
-    <>
- 
-    <Router>
-    <UpperNav />
-      <PageRouter/>
-    </Router>
-    <Footer />
-    </>
+    <Auth0Provider
+      domain={domain}
+      clientId={clientId}
+      redirectUri={window.location.origin}
+    >
+      <CartProvider>
+        <Router>
+          <Layout>
+            <AppRoutes />
+          </Layout>
+        </Router>
+      </CartProvider>
+    </Auth0Provider>
   )
 }
 

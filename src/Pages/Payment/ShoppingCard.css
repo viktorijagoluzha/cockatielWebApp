@@ -1,0 +1,32 @@
+.cart-badge {
+  position: absolute;
+  top: -5px;
+  right: -10px;
+  font-size: 0.75rem;
+}
+
+.cart-item-image {
+  transition: transform 0.3s ease;
+}
+
+.cart-item-image:hover {
+  transform: scale(1.05);
+}
+
+.quantity-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cart-summary {
+  position: sticky;
+  top: 100px;
+}
+
+@media (max-width: 768px) {
+  .cart-summary {
+    position: relative;
+    top: 0;
+  }
+}
